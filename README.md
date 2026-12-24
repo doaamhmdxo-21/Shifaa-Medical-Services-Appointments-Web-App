@@ -41,5 +41,3 @@ The interface is responsive and supports Arabic and English.
 
 ## Team & Supervision
 **Team Leader & Web Developer:** Doaa Mohamed Salah ([GitHub](https://github.com/doaamhmdxo-21) · [LinkedIn](https://linkedin.com/in/doaa-mohamed-091164375))
-
-**Supervised by:** Dr. Seham Mohsen and Mr. Ali Samy
